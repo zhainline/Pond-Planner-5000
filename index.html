@@ -107,8 +107,8 @@ body[data-type=earthen] .only-liner{display:none!important}
 }
 @media(prefers-reduced-motion:reduce){#toast{transition:none}}
 #welcome{position:fixed;inset:0;z-index:20000;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#1f8fd6 0%,#0b4f86 55%,#0b2236 100%);color:#fff;text-align:center;padding:24px}
-#welcome .wc{display:grid;justify-items:center;gap:18px;max-width:520px}
-#welcome img{width:clamp(150px,32vw,220px);height:clamp(150px,32vw,220px);border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 10px 40px rgba(0,0,0,.45)}
+#welcome .wc{display:grid;justify-items:center;gap:16px;max-width:620px}
+#welcome img{width:min(62vmin,460px);height:min(62vmin,460px);border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 10px 40px rgba(0,0,0,.45)}
 #welcome h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:600}
 #welcome p{margin:0;opacity:.85;font-size:17px}
 #welcome button{border:0;background:#fff;color:#0b4f86;font-size:20px;font-weight:600;padding:14px 48px;border-radius:999px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.3);min-height:54px}
@@ -120,7 +120,7 @@ body[data-type=earthen] .only-liner{display:none!important}
 </style>
 </head>
 <body data-type="earthen">
-<div id="welcome" role="dialog" aria-label="Welcome"><div class="wc"><img src="logo.jpg" alt="Pond Planner 5000 logo"><h1>Pond Planner 5000</h1><p>Design your pond on the real map: shape, depth, gallons, dirt and drawings.</p><button id="enterBtn" autofocus>Enter</button></div></div>
+<div id="welcome" role="dialog" aria-label="Welcome"><div class="wc"><img src="logo-big.jpg" alt="Pond Planner 5000 logo"><h1>Pond Planner 5000</h1><p>Design your pond on the real map: shape, depth, gallons, dirt and drawings.</p><button id="enterBtn" autofocus>Enter</button></div></div>
 <header>
  <div class="logo"><img src="logo.jpg" alt="Pond Planner 5000 logo" width="40" height="40">Pond Planner 5000</div>
  <input id="dName" aria-label="Design name" placeholder="Design name">
